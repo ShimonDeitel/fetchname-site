@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fetchname &mdash; The perfect name from a photo</title>
+<meta name="description" content="Snap a photo of your pet, add a vibe word or two, and get a shortlist of names that fit how your animal actually looks and acts. Native iOS app.">
+<style>
+  :root{
+    --blue:#007AFF;
+    --ink:#111;
+    --muted:#666;
+    --line:#e6e6e6;
+    --bg:#fff;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--blue);text-decoration:none;}
+  a:hover{text-decoration:underline;}
+  .wrap{max-width:760px;margin:0 auto;padding:0 24px;}
+  header{padding:72px 0 40px;text-align:center;border-bottom:1px solid var(--line);}
+  .badge{
+    display:inline-block;font-size:13px;letter-spacing:.04em;text-transform:uppercase;
+    color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:6px 14px;margin-bottom:24px;
+  }
+  h1{font-size:46px;line-height:1.1;margin:0 0 12px;letter-spacing:-0.02em;}
+  .subtitle{font-size:21px;color:var(--muted);margin:0 auto;max-width:520px;}
+  .cta{margin-top:32px;}
+  .btn{
+    display:inline-block;background:var(--blue);color:#fff;font-size:17px;font-weight:600;
+    padding:13px 28px;border-radius:12px;
+  }
+  .btn:hover{text-decoration:none;opacity:.92;}
+  section{padding:48px 0;border-bottom:1px solid var(--line);}
+  h2{font-size:27px;margin:0 0 16px;letter-spacing:-0.01em;}
+  h3{font-size:18px;margin:0 0 6px;}
+  p{margin:0 0 16px;font-size:17px;}
+  .lead{font-size:19px;color:#333;}
+  .steps{list-style:none;padding:0;margin:24px 0 0;counter-reset:step;}
+  .steps li{position:relative;padding:0 0 22px 48px;}
+  .steps li:before{
+    counter-increment:step;content:counter(step);
+    position:absolute;left:0;top:0;width:32px;height:32px;border-radius:50%;
+    background:var(--blue);color:#fff;font-weight:600;display:flex;align-items:center;justify-content:center;font-size:15px;
+  }
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:8px;}
+  .card{border:1px solid var(--line);border-radius:14px;padding:22px;}
+  .card h3{color:var(--ink);}
+  .card .price{font-size:15px;color:var(--blue);font-weight:600;margin-bottom:10px;}
+  .card ul{margin:0;padding-left:18px;color:#333;font-size:16px;}
+  .card ul li{margin-bottom:6px;}
+  .note{font-size:14px;color:var(--muted);margin-top:14px;}
+  footer{padding:40px 0 64px;text-align:center;}
+  footer .links a{margin:0 12px;font-size:16px;}
+  footer .copy{margin-top:20px;color:var(--muted);font-size:14px;}
+  @media (max-width:600px){
+    header{padding:52px 0 32px;}
+    h1{font-size:34px;}
+    .subtitle{font-size:18px;}
+    .grid{grid-template-columns:1fr;}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <span class="badge">iOS App</span>
+    <h1>Fetchname</h1>
+    <p class="subtitle">The perfect name from a photo.</p>
+    <div class="cta"><a class="btn" href="#how">See how it works</a></div>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>What it does</h2>
+    <p class="lead">Stuck on what to call your new pet? Snap or pick a photo, add a vibe word or two, and Fetchname returns a shortlist of names that actually fit your animal.</p>
+    <p>A vision model looks at your pet's real look and the personality you describe, then suggests 6&ndash;8 names. Each one comes with a short meaning and a one-line reason that references what it saw &mdash; "orange fur and a grumpy face, so Marmalade." You favorite the ones you love, reroll for fresh ideas, and mark the one that sticks. Everything you save lives on your device.</p>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <h2>How it works</h2>
+    <ol class="steps">
+      <li><strong>Add your pet.</strong> Take a photo or pick one from your library, then confirm the species.</li>
+      <li><strong>Set the vibe.</strong> Pick up to two vibe words &mdash; Cuddly, Sassy, Regal, Goofy &mdash; or add your own note.</li>
+      <li><strong>Get a shortlist.</strong> Fetchname returns 6&ndash;8 names, each with a meaning and a reason tied to what it saw.</li>
+      <li><strong>Pick the one.</strong> Favorite, reroll, filter by tone, then mark the keeper and share a reveal card.</li>
+    </ol>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Free vs Pro</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Free</h3>
+        <div class="price">Always free</div>
+        <ul>
+          <li>One full shortlist per pet</li>
+          <li>One reroll per pet</li>
+          <li>Cute and Classic tones</li>
+          <li>Save your pets on device</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Pro</h3>
+        <div class="price">$0.99 / month</div>
+        <ul>
+          <li>Unlimited names and rerolls</li>
+          <li>All tone packs, Surprise me, and themed sets (Mythology, Foodie, Vintage)</li>
+          <li>Name pairs and litters for matching sets</li>
+          <li>Shareable reveal card export and unlimited history</li>
+          <li>Deeper meanings &mdash; origin, popularity, personality match</li>
+        </ul>
+      </div>
+    </div>
+    <p class="note">Pro is a $0.99/month auto-renewable subscription billed through your Apple ID. It renews automatically unless cancelled at least 24 hours before the end of the current period. Manage or cancel anytime in your App Store settings.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="links">
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Use</a>
+      <a href="support.html">Support</a>
+    </div>
+    <div class="copy">&copy; 2026 Fetchname. All rights reserved.</div>
+  </div>
+</footer>
+</body>
+</html>
